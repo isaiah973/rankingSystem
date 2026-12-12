@@ -1,16 +1,16 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
+export default function ScrollToTop() {
+  const { hash, key } = useLocation();
 
   useEffect(() => {
-    // This runs every time the route changes
-    // This runs every time the route changes
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    if (hash) {
+      document.getElementById(hash.slice(1))?.scrollIntoView();
+    } else {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [hash, key]);
 
   return null;
 }
-
-export default ScrollToTop;

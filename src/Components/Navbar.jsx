@@ -1,6 +1,6 @@
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
-import { Link, NavLink, useLocation } from "react-router-dom";
+import { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 
 const links = [
   { label: "Home", to: "/" },
@@ -10,11 +10,6 @@ const links = [
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const location = useLocation();
-
-  useEffect(() => {
-    setIsOpen(false);
-  }, [location.pathname]);
 
   return (
     <header className="relative z-50 border-b border-[#171713]/15 bg-[#f4efe4] text-[#171713]">
@@ -22,9 +17,10 @@ const Navbar = () => {
         <Link
           to="/"
           className="text-2xl font-black tracking-[-0.05em] transition-colors hover:text-[#e94b35]"
-          aria-label="TESWA home"
+          aria-label="Echoes of Voices home"
+          onClick={() => setIsOpen(false)}
         >
-          TESWA
+          Echoes <span className="font-serif font-normal italic text-[#ad3223]">of Voices</span>
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">
@@ -32,6 +28,7 @@ const Navbar = () => {
             <NavLink
               key={link.to}
               to={link.to}
+              onClick={() => setIsOpen(false)}
               className={({ isActive }) =>
                 `relative px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] transition-colors hover:text-[#e94b35] ${
                   isActive
@@ -46,10 +43,11 @@ const Navbar = () => {
         </div>
 
         <Link
-          to="/payment"
+          to="/#contestants"
+          onClick={() => setIsOpen(false)}
           className="group hidden items-center gap-2 bg-[#171713] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-white transition hover:bg-[#e94b35] md:inline-flex"
         >
-          Cast your vote
+          Contestants
           <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </Link>
 
@@ -72,25 +70,26 @@ const Navbar = () => {
         }`}
       >
         <div className="px-6 pb-6 pt-3 sm:px-10">
-          {links.map((link, index) => (
+          {links.map((link) => (
             <NavLink
               key={link.to}
               to={link.to}
+              onClick={() => setIsOpen(false)}
               className={({ isActive }) =>
                 `flex items-center justify-between border-b border-[#171713]/15 py-4 text-sm font-black uppercase tracking-[0.12em] ${
                   isActive ? "text-[#e94b35]" : "text-[#171713]"
                 }`
               }
             >
-              <span>{link.label}</span>
-              <span className="font-serif text-sm italic text-[#171713]/35">0{index + 1}</span>
+              {link.label}
             </NavLink>
           ))}
           <Link
-            to="/payment"
+            to="/#contestants"
+            onClick={() => setIsOpen(false)}
             className="mt-5 flex items-center justify-between bg-[#e94b35] px-5 py-4 text-sm font-bold uppercase tracking-[0.12em] text-white"
           >
-            Cast your vote
+            Contestants
             <ArrowUpRight size={18} />
           </Link>
         </div>

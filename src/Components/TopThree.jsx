@@ -98,7 +98,7 @@ const TopThree = () => {
                     <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: rank.color, boxShadow: `0 0 0 5px ${rank.tint}` }} />
                     <p className="text-[9px] font-black uppercase tracking-[0.22em]" style={{ color: rank.color }}>{rank.medal} contender</p>
                   </div>
-                  <h3 className="mt-2 min-h-10 text-lg font-black uppercase leading-tight tracking-[-0.03em]">{contestant.name}</h3>
+                  <h3 className="mt-2 min-h-10 text-lg font-black leading-tight tracking-[-0.03em]">{contestant.name}</h3>
 
                   <div className="my-3.5 flex items-end justify-between border-y border-[#171713]/15 py-3">
                     <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#171713]/45">Verified votes</span>
