@@ -6,12 +6,18 @@ import {
   ReceiptText,
 } from "lucide-react";
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import Contestants from "../Data/Contestants";
 import Footer from "../Components/Footer";
 import Navbar from "../Components/Navbar";
 
 const accountNumber = "9037544253";
 
 const PaymentPage = () => {
+  const [params] = useSearchParams();
+  const contestant = Contestants.find(
+    (entry) => entry.contestantId === params.get("contestant"),
+  );
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
@@ -22,7 +28,9 @@ const PaymentPage = () => {
 
   const handleSendReceipt = () => {
     const phoneNumber = "2348088592754";
-    const message =
+    const message = contestant
+      ? `Hello! Here is my voting receipt for ${contestant.name} (${contestant.contestantId}).`
+      :
       "Hello! I've made my payment for the voting. Here is my receipt.";
     const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
@@ -46,7 +54,7 @@ const PaymentPage = () => {
               </p>
             </div>
 
-            <h1 className="max-w-2xl text-[clamp(3.5rem,7vw,6.8rem)] font-black uppercase leading-[0.84] tracking-[-0.065em]">
+            <h1 className="max-w-2xl text-[clamp(2.4rem,7vw,6.8rem)] font-black uppercase leading-[0.84] tracking-[-0.065em]">
               Payment
               <span className="block font-serif font-normal italic text-[#e94b35]">
                 Information
@@ -65,8 +73,14 @@ const PaymentPage = () => {
                 size={22}
               />
               <p className="text-sm font-medium leading-6">
-                Use the code of the contestant you are voting for as your
-                payment description.
+                {contestant ? (
+                  <>
+                    Voting for <strong>{contestant.name}</strong>. Use{" "}
+                    <strong>{contestant.contestantId}</strong> as your payment description.
+                  </>
+                ) : (
+                  "Use the contestant’s code as your payment description."
+                )}
               </p>
             </div>
           </section>

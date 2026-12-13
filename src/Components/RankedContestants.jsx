@@ -1,5 +1,6 @@
 import { MicVocal, Search } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Contestants from "../Data/Contestants";
 import BackToTopButton from "./BackToTopButton";
 
@@ -32,12 +33,11 @@ export default function RankedContestants() {
   }
 
   return (
-    <section id="contestants" className="bg-[#f4efe4] px-6 py-20 text-[#171713] sm:px-10 lg:px-16">
+    <section id="contestants" className="bg-[#f4efe4] px-4 pt-5 pb-20 text-[#171713] sm:px-10 lg:px-16">
       <div className="mx-auto max-w-7xl">
-        <header className="grid gap-8 border-b border-[#171713]/20 pb-9 md:grid-cols-[1fr_360px] md:items-end">
+        <header className="grid gap-3 border-b border-[#171713]/20 pb-4 md:grid-cols-[1fr_360px] md:items-end">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#e94b35]">Echoes of Voices</p>
-            <h2 className="mt-4 text-4xl font-black uppercase tracking-[-0.055em] sm:text-6xl">
+            <h2 className="text-3xl font-black uppercase tracking-[-0.055em] sm:text-4xl">
               All <span className="font-serif font-normal italic text-[#e94b35]">contestants</span>
             </h2>
           </div>
@@ -55,7 +55,7 @@ export default function RankedContestants() {
           </label>
         </header>
 
-        <div className="grid grid-cols-2 items-stretch gap-3 pt-8 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-2 items-stretch gap-3 pt-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
           {filteredContestants.map((contestant) => (
             <article key={contestant.profileImage} className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#171713]/10 bg-white text-[#171713] shadow-[0_8px_28px_rgba(23,23,19,.08)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_38px_rgba(23,23,19,.14)] sm:rounded-2xl">
               <div className="relative h-44 overflow-hidden bg-[#ded8cc] p-1.5 sm:h-64 sm:p-2.5">
@@ -73,7 +73,13 @@ export default function RankedContestants() {
                     <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#171713]/45">Verified votes</p>
                     <p className="mt-1 text-2xl font-black leading-none tracking-[-0.06em] sm:text-3xl">{contestant.votes.toLocaleString()}</p>
                   </div>
-                  <span className="text-right text-xs font-semibold text-[#171713]/65">Voting closed</span>
+                  <Link
+                    to={`/payment?contestant=${contestant.contestantId}`}
+                    aria-label={`Vote for ${contestant.name}`}
+                    className="rounded-lg bg-[#ad3223] px-3 py-3 text-sm font-bold text-white hover:bg-[#171713] sm:px-5"
+                  >
+                    Vote
+                  </Link>
                 </div>
               </div>
             </article>

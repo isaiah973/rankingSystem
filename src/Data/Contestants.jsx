@@ -591,6 +591,30 @@ const Contestants = [
     votes: 0,
     contestantId: "0079",
   },
+
+  {
+    id: 80,
+    name: "Favour Awele Osakwe",
+    profileImage: "/Images/favouraweleosakwe.jpeg",
+    votes: 0,
+    contestantId: "0080",
+  },
+
+  {
+    id: 83,
+    name: "Silver",
+    profileImage: "/Images/silver.jpeg",
+    votes: 0,
+    contestantId: "0083",
+  },
+
+  {
+    id: 85,
+    name: "Ogbonyomi Zion Anuoluwapo",
+    profileImage: "/Images/ogbonyomizionanuoluwapo.jpeg",
+    votes: 0,
+    contestantId: "0085",
+  },
 ];
 
 export default Contestants;
