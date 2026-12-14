@@ -609,6 +609,14 @@ const Contestants = [
   },
 
   {
+    id: 84,
+    name: "Philip Success Chinedum",
+    profileImage: "/Images/PhilipSuccessChinedum.jpeg",
+    votes: 0,
+    contestantId: "0084",
+  },
+
+  {
     id: 85,
     name: "Ogbonyomi Zion Anuoluwapo",
     profileImage: "/Images/ogbonyomizionanuoluwapo.jpeg",
