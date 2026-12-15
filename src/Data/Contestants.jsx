@@ -623,6 +623,14 @@ const Contestants = [
     votes: 0,
     contestantId: "0085",
   },
+
+  {
+    id: 87,
+    name: "Tunmise Olayinka",
+    profileImage: "/Images/TunmiseOlayinka.jpeg",
+    votes: 0,
+    contestantId: "0087",
+  },
 ];
 
 export default Contestants;
