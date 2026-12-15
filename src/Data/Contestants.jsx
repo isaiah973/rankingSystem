@@ -561,6 +561,14 @@ const Contestants = [
   },
 
   {
+    id: 74,
+    name: "Akinsehinde Kehinde Deborah",
+    profileImage: "/Images/AkinsehindeKehindeDeborah.jpeg",
+    votes: 0,
+    contestantId: "0074",
+  },
+
+  {
     id: 75,
     name: "Happiness Ugwu",
     profileImage: "/Images/happinessugwu.jpeg",
@@ -598,6 +606,14 @@ const Contestants = [
     profileImage: "/Images/favouraweleosakwe.jpeg",
     votes: 0,
     contestantId: "0080",
+  },
+
+  {
+    id: 81,
+    name: "Ogundipe Praise",
+    profileImage: "/Images/OgundipePraise.jpeg",
+    votes: 0,
+    contestantId: "0081",
   },
 
   {
