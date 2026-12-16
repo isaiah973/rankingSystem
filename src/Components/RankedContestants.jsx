@@ -4,7 +4,27 @@ import { Link } from "react-router-dom";
 import Contestants from "../Data/Contestants";
 import BackToTopButton from "./BackToTopButton";
 
-const rankedContestants = [...Contestants].sort((a, b) => b.votes - a.votes);
+const podium = [
+  {
+    frame: "border-[#c59021] bg-[#fff8df] ring-2 ring-[#e6b543]",
+    metal: "from-[#d89b22] via-[#fff0a3] to-[#e7ac32]",
+    accent: "bg-[#693f06]",
+  },
+  {
+    frame: "border-[#8697ab] bg-[#f1f5fa] ring-2 ring-[#b3c1d1]",
+    metal: "from-[#97a9bf] via-[#f4f8ff] to-[#a7b6c8]",
+    accent: "bg-[#354960]",
+  },
+  {
+    frame: "border-[#b46a42] bg-[#fff1e7] ring-2 ring-[#d59770]",
+    metal: "from-[#ce885c] via-[#ffdab4] to-[#da9265]",
+    accent: "bg-[#783919]",
+  },
+];
+
+const rankedContestants = [...Contestants]
+  .sort((a, b) => b.votes - a.votes)
+  .map((contestant, index) => ({ ...contestant, award: podium[index] }));
 
 export default function RankedContestants() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -58,9 +78,9 @@ export default function RankedContestants() {
         </header>
 
         <div className="grid grid-cols-2 items-stretch gap-3 pt-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
-          {filteredContestants.map((contestant) => (
-            <article key={contestant.profileImage} className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#171713]/10 bg-white text-[#171713] shadow-[0_8px_28px_rgba(23,23,19,.08)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_38px_rgba(23,23,19,.14)] sm:rounded-2xl">
-              <div className="relative h-44 overflow-hidden bg-[#ded8cc] p-1.5 sm:h-64 sm:p-2.5">
+          {filteredContestants.map(({ award, ...contestant }) => (
+            <article key={contestant.profileImage} className={`group flex h-full flex-col overflow-hidden rounded-xl border ${award?.frame ?? "border-[#171713]/10 bg-white"} text-[#171713] shadow-[0_8px_28px_rgba(23,23,19,.08)] transition duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_38px_rgba(23,23,19,.14)] sm:rounded-2xl`}>
+              <div className={`relative h-44 overflow-hidden p-1.5 sm:h-64 sm:p-2.5 ${award ? `bg-gradient-to-br ${award.metal}` : "bg-[#ded8cc]"}`}>
                 <img src={contestant.profileImage} alt={contestant.name} className="h-full w-full rounded-xl object-contain transition duration-700 group-hover:scale-[1.015]" />
                 <div className="pointer-events-none absolute inset-1.5 rounded-xl bg-gradient-to-t from-[#171713]/45 via-transparent to-transparent sm:inset-2.5" />
                 <span className="absolute bottom-2 left-2 rounded-full bg-white/95 px-2 py-1.5 text-[8px] font-black uppercase tracking-[0.1em] text-[#171713] shadow-sm backdrop-blur-sm sm:bottom-4 sm:left-4 sm:px-3.5 sm:py-2 sm:text-[9px] sm:tracking-[0.16em]">
@@ -78,7 +98,7 @@ export default function RankedContestants() {
                   <Link
                     to={`/payment?contestant=${contestant.contestantId}`}
                     aria-label={`Vote for ${contestant.name}`}
-                    className="rounded-lg bg-[#ad3223] px-3 py-3 text-sm font-bold text-white hover:bg-[#171713] sm:px-5"
+                    className={`rounded-lg ${award?.accent ?? "bg-[#ad3223]"} px-3 py-3 text-sm font-bold text-white hover:bg-[#171713] sm:px-5`}
                   >
                     Vote
                   </Link>
