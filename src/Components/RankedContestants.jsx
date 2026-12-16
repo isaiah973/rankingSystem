@@ -4,9 +4,11 @@ import { Link } from "react-router-dom";
 import Contestants from "../Data/Contestants";
 import BackToTopButton from "./BackToTopButton";
 
+const rankedContestants = [...Contestants].sort((a, b) => b.votes - a.votes);
+
 export default function RankedContestants() {
   const [searchTerm, setSearchTerm] = useState("");
-  const filteredContestants = Contestants.filter(
+  const filteredContestants = rankedContestants.filter(
     (contestant) =>
       contestant.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
       contestant.contestantId.toLowerCase().includes(searchTerm.toLowerCase()),
