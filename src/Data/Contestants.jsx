@@ -36,7 +36,7 @@ const Contestants = [
     id: 5,
     name: "Timothy Happiness Kadiri",
     profileImage: "/Images/timothyhappinesskadiri.jpeg",
-    votes: 300,
+    votes: 387,
     contestantId: "0005",
   },
 
@@ -44,7 +44,7 @@ const Contestants = [
     id: 6,
     name: "Micah Ayomide Oladipo",
     profileImage: "/Images/micahayomideoladipo.jpeg",
-    votes: 314,
+    votes: 378,
     contestantId: "0006",
   },
 
@@ -108,7 +108,7 @@ const Contestants = [
     id: 14,
     name: "Oke Faith Stephen",
     profileImage: "/Images/okefaithstephen.jpeg",
-    votes: 35,
+    votes: 95,
     contestantId: "0014",
   },
 
@@ -164,7 +164,7 @@ const Contestants = [
     id: 21,
     name: "Yusuph Aliyyah Funmilayo",
     profileImage: "/Images/yusuphaliyyahfunmilayo.jpeg",
-    votes: 88,
+    votes: 91,
     contestantId: "0021",
   },
 
@@ -180,7 +180,7 @@ const Contestants = [
     id: 23,
     name: "Shoyemi Omobolaji Christiana",
     profileImage: "/Images/shoyemiomobolajichristiana.jpeg",
-    votes: 290,
+    votes: 332,
     contestantId: "0023",
   },
 
@@ -300,7 +300,7 @@ const Contestants = [
     id: 38,
     name: "Chiamaka Victoria",
     profileImage: "/Images/chiamakavictoria.jpeg",
-    votes: 383,
+    votes: 428,
     contestantId: "0038",
   },
 
@@ -316,7 +316,7 @@ const Contestants = [
     id: 40,
     name: "Florence Elemchi Oyo",
     profileImage: "/Images/florenceelemchioyo.jpeg",
-    votes: 96,
+    votes: 106,
     contestantId: "0040",
   },
 
@@ -356,7 +356,7 @@ const Contestants = [
     id: 45,
     name: "Osasti Osarenren",
     profileImage: "/Images/osastiosarenren.jpeg",
-    votes: 213,
+    votes: 282,
     contestantId: "0045",
   },
 
@@ -364,7 +364,7 @@ const Contestants = [
     id: 46,
     name: "Aletile Oluwatosin Faith",
     profileImage: "/Images/aletileoluwatosinfaith.jpeg",
-    votes: 376,
+    votes: 417,
     contestantId: "0046",
   },
 
@@ -412,7 +412,7 @@ const Contestants = [
     id: 53,
     name: "Jonah Nenpominyi Habila",
     profileImage: "/Images/jonahnenpominyihabila.jpeg",
-    votes: 66,
+    votes: 76,
     contestantId: "0053",
   },
 
@@ -492,7 +492,7 @@ const Contestants = [
     id: 64,
     name: "Anita Emah",
     profileImage: "/Images/anitaemah.jpeg",
-    votes: 207,
+    votes: 230,
     contestantId: "0064",
   },
 
@@ -564,7 +564,7 @@ const Contestants = [
     id: 74,
     name: "Akinsehinde Kehinde Deborah",
     profileImage: "/Images/AkinsehindeKehindeDeborah.jpeg",
-    votes: 61,
+    votes: 86,
     contestantId: "0074",
   },
 
@@ -604,7 +604,7 @@ const Contestants = [
     id: 80,
     name: "Favour Awele Osakwe",
     profileImage: "/Images/favouraweleosakwe.jpeg",
-    votes: 42,
+    votes: 79,
     contestantId: "0080",
   },
 
@@ -612,7 +612,7 @@ const Contestants = [
     id: 81,
     name: "Ogundipe Praise",
     profileImage: "/Images/OgundipePraise.jpeg",
-    votes: 361,
+    votes: 488,
     contestantId: "0081",
   },
 
