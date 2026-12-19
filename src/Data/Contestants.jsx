@@ -148,7 +148,7 @@ const Contestants = [
     id: 19,
     name: "Eugene Chisom Jemima",
     profileImage: "/Images/eugenechisomjemima.jpeg",
-    votes: 0,
+    votes: 5,
     contestantId: "0019",
   },
 
