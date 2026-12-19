@@ -36,7 +36,7 @@ const Contestants = [
     id: 5,
     name: "Timothy Happiness Kadiri",
     profileImage: "/Images/timothyhappinesskadiri.jpeg",
-    votes: 387,
+    votes: 500,
     contestantId: "0005",
   },
 
@@ -44,7 +44,7 @@ const Contestants = [
     id: 6,
     name: "Micah Ayomide Oladipo",
     profileImage: "/Images/micahayomideoladipo.jpeg",
-    votes: 378,
+    votes: 565,
     contestantId: "0006",
   },
 
@@ -108,7 +108,7 @@ const Contestants = [
     id: 14,
     name: "Oke Faith Stephen",
     profileImage: "/Images/okefaithstephen.jpeg",
-    votes: 95,
+    votes: 100,
     contestantId: "0014",
   },
 
@@ -180,7 +180,7 @@ const Contestants = [
     id: 23,
     name: "Shoyemi Omobolaji Christiana",
     profileImage: "/Images/shoyemiomobolajichristiana.jpeg",
-    votes: 332,
+    votes: 350,
     contestantId: "0023",
   },
 
@@ -300,7 +300,7 @@ const Contestants = [
     id: 38,
     name: "Chiamaka Victoria",
     profileImage: "/Images/chiamakavictoria.jpeg",
-    votes: 428,
+    votes: 472,
     contestantId: "0038",
   },
 
@@ -316,7 +316,7 @@ const Contestants = [
     id: 40,
     name: "Florence Elemchi Oyo",
     profileImage: "/Images/florenceelemchioyo.jpeg",
-    votes: 106,
+    votes: 123,
     contestantId: "0040",
   },
 
@@ -356,7 +356,7 @@ const Contestants = [
     id: 45,
     name: "Osasti Osarenren",
     profileImage: "/Images/osastiosarenren.jpeg",
-    votes: 282,
+    votes: 284,
     contestantId: "0045",
   },
 
@@ -364,7 +364,7 @@ const Contestants = [
     id: 46,
     name: "Aletile Oluwatosin Faith",
     profileImage: "/Images/aletileoluwatosinfaith.jpeg",
-    votes: 417,
+    votes: 720,
     contestantId: "0046",
   },
 
@@ -492,7 +492,7 @@ const Contestants = [
     id: 64,
     name: "Anita Emah",
     profileImage: "/Images/anitaemah.jpeg",
-    votes: 230,
+    votes: 280,
     contestantId: "0064",
   },
 
@@ -604,7 +604,7 @@ const Contestants = [
     id: 80,
     name: "Favour Awele Osakwe",
     profileImage: "/Images/favouraweleosakwe.jpeg",
-    votes: 79,
+    votes: 158,
     contestantId: "0080",
   },
 
@@ -612,7 +612,7 @@ const Contestants = [
     id: 81,
     name: "Ogundipe Praise",
     profileImage: "/Images/OgundipePraise.jpeg",
-    votes: 488,
+    votes: 672,
     contestantId: "0081",
   },
 
