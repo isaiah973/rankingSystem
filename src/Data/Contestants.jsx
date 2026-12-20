@@ -12,7 +12,7 @@ const Contestants = [
     id: 2,
     name: "Emmanuella Igboafu",
     profileImage: "/Images/emmanuellaigboafu.jpeg",
-    votes: 305,
+    votes: 1350,
     contestantId: "0002",
   },
 
@@ -36,7 +36,7 @@ const Contestants = [
     id: 5,
     name: "Timothy Happiness Kadiri",
     profileImage: "/Images/timothyhappinesskadiri.jpeg",
-    votes: 500,
+    votes: 556,
     contestantId: "0005",
   },
 
@@ -44,7 +44,7 @@ const Contestants = [
     id: 6,
     name: "Micah Ayomide Oladipo",
     profileImage: "/Images/micahayomideoladipo.jpeg",
-    votes: 565,
+    votes: 1110,
     contestantId: "0006",
   },
 
@@ -180,7 +180,7 @@ const Contestants = [
     id: 23,
     name: "Shoyemi Omobolaji Christiana",
     profileImage: "/Images/shoyemiomobolajichristiana.jpeg",
-    votes: 350,
+    votes: 1111,
     contestantId: "0023",
   },
 
@@ -300,7 +300,7 @@ const Contestants = [
     id: 38,
     name: "Chiamaka Victoria",
     profileImage: "/Images/chiamakavictoria.jpeg",
-    votes: 472,
+    votes: 1065,
     contestantId: "0038",
   },
 
@@ -364,7 +364,7 @@ const Contestants = [
     id: 46,
     name: "Aletile Oluwatosin Faith",
     profileImage: "/Images/aletileoluwatosinfaith.jpeg",
-    votes: 720,
+    votes: 1433,
     contestantId: "0046",
   },
 
@@ -548,7 +548,7 @@ const Contestants = [
     id: 71,
     name: "Mercy Iyanuoluwa Adelakun",
     profileImage: "/Images/mercyiyanuoluwaadelakun.jpeg",
-    votes: 170,
+    votes: 202,
     contestantId: "0071",
   },
 
@@ -604,7 +604,7 @@ const Contestants = [
     id: 80,
     name: "Favour Awele Osakwe",
     profileImage: "/Images/favouraweleosakwe.jpeg",
-    votes: 158,
+    votes: 248,
     contestantId: "0080",
   },
 
@@ -612,7 +612,7 @@ const Contestants = [
     id: 81,
     name: "Ogundipe Praise",
     profileImage: "/Images/OgundipePraise.jpeg",
-    votes: 672,
+    votes: 920,
     contestantId: "0081",
   },
 
