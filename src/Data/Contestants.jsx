@@ -548,7 +548,7 @@ const Contestants = [
     id: 71,
     name: "Mercy Iyanuoluwa Adelakun",
     profileImage: "/Images/mercyiyanuoluwaadelakun.jpeg",
-    votes: 202,
+    votes: 205,
     contestantId: "0071",
   },
 
